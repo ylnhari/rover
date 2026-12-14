@@ -1,5 +1,7 @@
 # Rover project instructions
 
+**Agent work split:** Codex CLI and Antigravity do the building, split by task complexity; Claude plans and reviews; any subagent or session starts on Sonnet and moves to Opus only for a complex task.
+
 > **Setup:** use `AGENTIC.local.md` (copied from its tracked example) for
 > machine-local values that any host may read when configured. A native host
 > may additionally use its own ignored local adapter. Personal/global
